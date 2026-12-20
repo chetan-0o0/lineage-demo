@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "repo": "chetan-0o0/lineage-demo",
+  "commit": {
+    "sha": "1305722539bb342856e4cace89b52ed8d7416392",
+    "subject": "demo(ai-assisted): submission 1797776698065",
+    "author": "Lineage Demo Bot <demo@lineage.dev>",
+    "committedAt": "2026-12-20T14:24:58Z"
+  },
+  "envelope": {
+    "payloadType": "application/vnd.in-toto+json",
+    "payload": "eyJfdHlwZSI6Imh0dHBzOi8vaW4tdG90by5pby9TdGF0ZW1lbnQvdjEiLCJwcmVkaWNhdGUiOnsiYWdlbnQiOnsibW9kZSI6ImRlbW8td2ViIiwibW9kZWwiOnsiaWQiOiJvcGVuYWkvZ3B0LW9zcy0xMjBiIiwicHJvdmlkZXIiOiJncm9xIn19LCJhdXRob3JzaGlwIjp7Imh1bWFuQXBwcm92ZXIiOnsiYXBwcm92YWxTaWciOiJEZWhRd3Zwdm5MbEZXSEZKSUxoNk05RFdLNlRuaHU2WTdPanN0OWNGVVZZRFE4dHRBMm45MjB0bXBwSFZZM1lITzNRRFB0L2xsbnhpdll1SllKQUNNZz09IiwiYXBwcm92ZWQiOnRydWUsImFwcHJvdmVkQXQiOiIyMDI2LTEyLTIwVDE0OjI0OjU4WiIsIm5hbWUiOiJEZW1vIFJldmlld2VyIiwicHVibGljS2V5IjoiTUZrd0V3WUhLb1pJemowQ0FRWUlLb1pJemowREFRY0RRZ0FFdUxkbUI0WndjTEoyQ2JPTUhvMlRYMzFOenIwUGQ2NjVZYkxTU2NKQ3I5Rnc4RmZ2UEZLckZSelJqMGtxbUVtODd1endlUXFhTzFaY1NzdEJwOXpuWmc9PSJ9LCJodW1hblNoYXJlUGVyY2VudCI6NSwia2luZCI6ImFpLWFzc2lzdGVkIn0sImNyZWF0ZWRBdCI6IjIwMjYtMTItMjBUMTQ6MjQ6NThaIiwiZ292ZXJuYW5jZSI6eyJhZ2VudHNNZFNoYTI1NiI6bnVsbCwicHJvbXB0U2hhMjU2IjoiNWNlM2Y1MmIzMTU0NTQ3OTM4N2RlMzM2OTVkYmJkM2U2ZTkyZmEyMTM5ZDY5ZWJjMmQ3YWJlMjhkODk1OWJhMiIsInNraWxscyI6W119LCJzY29wZSI6eyJmaWxlc0NoYW5nZWQiOjEsImxpbmVzQWRkZWQiOjQzLCJyaXNrQ2xhc3MiOiJsb3cifSwidG9vbCI6ImxpbmVhZ2UtZGVtby8wLjEuMCJ9LCJwcmVkaWNhdGVUeXBlIjoiaHR0cHM6Ly9saW5lYWdlLmRldi9Db2RlUHJvdmVuYW5jZS92MSIsInN1YmplY3QiOlt7ImRpZ2VzdCI6eyJnaXRDb21taXQiOiIxMzA1NzIyNTM5YmIzNDI4NTZlNGNhY2U4OWI1MmVkOGQ3NDE2MzkyIn0sIm5hbWUiOiJnaXQrY29tbWl0In1dfQ==",
+    "signatures": [
+      {
+        "keyid": "77d8b006dfe7701539dc7cb5bf5c49ba619894ba98d1720043c20b348d26129d",
+        "sig": "ptDIWBFx7V2uR7TnaMfuBPZ7eUW0gLeE+hj3eYKd06Mq240bLBZ7wIrTjhHwjMqCsiKpOzYfvdKgm8u1bGvyBA=="
+      }
+    ]
+  },
+  "trustedKeys": [
+    {
+      "keyid": "77d8b006dfe7701539dc7cb5bf5c49ba619894ba98d1720043c20b348d26129d",
+      "pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAlDucVKu+fbMaCWXzAArkHSMKsw0JuvGmj49uVE5jqvA=\n-----END PUBLIC KEY-----\n"
+    }
+  ],
+  "approverKeys": [
+    {
+      "name": "Demo Reviewer",
+      "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEuLdmB4ZwcLJ2CbOMHo2TX31Nzr0Pd665YbLSScJCr9Fw8FfvPFKrFRzRj0kqmEm87uzweQqaO1ZcSstBp9znZg=="
+    }
+  ],
+  "transparency": null,
+  "policy": {
+    "require_approver_for": [
+      "high"
+    ],
+    "allowed_models": []
+  },
+  "report": {
+    "status": "verified",
+    "aiFlagged": true,
+    "checks": [
+      {
+        "name": "attestation present",
+        "ok": true,
+        "detail": "signed by demo Ed25519 key"
+      },
+      {
+        "name": "scope matches diff",
+        "ok": true,
+        "detail": "linesAdded=43, filesChanged=1"
+      }
+    ]
+  }
+}
