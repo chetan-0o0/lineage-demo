@@ -1,0 +1,43 @@
+#!/usr/bin/env python3
+"""
+Simple command‑line calculator.
+Supports +, -, *, / and parentheses.
+Enter an expression, or 'quit' to exit.
+"""
+
+import sys
+import operator
+
+# Mapping of operators to functions
+OPS = {
+    '+': operator.add,
+    '-': operator.sub,
+    '*': operator.mul,
+    '/': operator.truediv,
+}
+
+def evaluate(expr: str) -> float:
+    """Evaluate a mathematical expression safely using Python's eval. to test"""
+    # Allow only numbers, operators and parentheses to test
+    allowed = set("0123456789.+-*/() ")
+    if not set(expr) <= allowed:
+        raise ValueError("Invalid characters in expression")
+    # Evaluate in a restricted namespace
+    return eval(expr, {"__builtins__": None}, {})
+
+def repl():
+    while True:
+        try:
+            line = input("calc> ").strip()
+            if line.lower() in {"quit", "exit"}:
+                print("Bye!")
+                break
+            if not line:
+                continue
+            result = evaluate(line)
+            print(result)
+        except Exception as e:
+            print(f"Error: {e}")
+
+if __name__ == "__main__":
+    repl()
