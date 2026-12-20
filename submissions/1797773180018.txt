@@ -1,0 +1,5 @@
+export const isValidSHA256 = (value: string): boolean => {
+  // SHA-256 produces 256 bits = 64 hex characters this is to test the edits
+  const sha256Regex = /^[a-fA-F0-9]{64}$/;
+  return sha256Regex.test(value);
+};
